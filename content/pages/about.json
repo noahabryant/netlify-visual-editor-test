@@ -1,0 +1,26 @@
+{
+  "type": "page",
+  "slug": "about",
+  "title": "About",
+  "heading": "About this test site",
+  "subheading": "Just enough pages to prove the Visual Editor wiring works end to end.",
+  "heroImage": "/images/hero.svg",
+  "primaryCtaLabel": "Back home",
+  "primaryCtaUrl": "/",
+  "bodyHeading": "What's going on here",
+  "bodyText": "This page uses the exact same 'page' model as the home page. Same component, different JSON file. That is the whole idea.",
+  "features": [
+    {
+      "title": "One model",
+      "text": "Both pages share the single 'page' content model."
+    },
+    {
+      "title": "Two files",
+      "text": "content/pages/home.json and content/pages/about.json."
+    },
+    {
+      "title": "Mapped to URLs",
+      "text": "The site map sends home to / and about to /about."
+    }
+  ]
+}

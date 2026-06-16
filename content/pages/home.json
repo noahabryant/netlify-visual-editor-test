@@ -1,0 +1,26 @@
+{
+  "type": "page",
+  "slug": "home",
+  "title": "Home",
+  "heading": "Build websites your whole team can edit",
+  "subheading": "A tiny demo wired up for Netlify Visual Editor. Edit this text visually and it saves straight back to Git.",
+  "heroImage": "/images/hero.svg",
+  "primaryCtaLabel": "Get started",
+  "primaryCtaUrl": "/about",
+  "bodyHeading": "Why this works",
+  "bodyText": "Every word on this page lives in a JSON file under /content. The components just render that JSON, so the design stays locked while the content stays editable.",
+  "features": [
+    {
+      "title": "Content in Git",
+      "text": "Every edit is a commit. Full history and easy rollbacks."
+    },
+    {
+      "title": "No broken layouts",
+      "text": "Editors change copy, not code. The structure is protected."
+    },
+    {
+      "title": "Live visual editing",
+      "text": "Click any text on the page and edit it in place."
+    }
+  ]
+}
